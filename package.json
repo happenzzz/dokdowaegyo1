@@ -1,0 +1,10 @@
+{
+  "name": "dokdo-diplomacy-gemini-cloudflare-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "초등 4~5학년 독도 외교 미션 웹앱 - GitHub + Cloudflare Pages Functions + Gemini API",
+  "scripts": {
+    "check": "node --check functions/api/health.js && node --check functions/api/diplomat.js"
+  }
+}
