@@ -5,6 +5,11 @@
   "type": "module",
   "description": "초등 4~5학년 독도 외교 미션 웹앱 - GitHub + Cloudflare Pages Functions + Gemini API",
   "scripts": {
-    "check": "node --check functions/api/health.js && node --check functions/api/diplomat.js"
+    "check": "node --check functions/api/health.js && node --check functions/api/diplomat.js",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.111.0"
   }
 }
